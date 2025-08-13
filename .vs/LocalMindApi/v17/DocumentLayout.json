@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\repositories\\chats\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\repositories\\chats\\ichatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\services\\chats\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\services\\chats\\chatservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\models\\chats\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\models\\chats\\chat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\repositories\\chats\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\repositories\\chats\\chatrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\services\\chatdetails\\chatdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\services\\chatdetails\\chatdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\services\\accounts\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\services\\accounts\\accountservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Migrations\\20250813090355_AddApiAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:LocalMindApi\\Migrations\\20250813090355_AddApiAI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\models\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\models\\users\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\models\\usercredentials\\usercredential.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\models\\usercredentials\\usercredential.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\repositories\\localais\\localaiapirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\repositories\\localais\\localaiapirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|e:\\b_m__personal profile\\shadowtextbotproject\\localmindapi\\localmindapi\\repositories\\localais\\ilocalaiapirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{581279A9-3E0E-46EA-8D10-EE84394FAD4C}|LocalMindApi\\LocalMindApi.csproj|solutionrelative:localmindapi\\repositories\\localais\\ilocalaiapirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chat.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Models\\Chats\\Chat.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Models\\Chats\\Chat.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Models\\Chats\\Chat.cs",
+              "RelativeToolTip": "LocalMindApi\\Models\\Chats\\Chat.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:56:04.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IChatRepository.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\Chats\\IChatRepository.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Repositories\\Chats\\IChatRepository.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\Chats\\IChatRepository.cs",
+              "RelativeToolTip": "LocalMindApi\\Repositories\\Chats\\IChatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:51:08.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ChatRepository.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\Chats\\ChatRepository.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Repositories\\Chats\\ChatRepository.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\Chats\\ChatRepository.cs",
+              "RelativeToolTip": "LocalMindApi\\Repositories\\Chats\\ChatRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:50:19.779Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Controllers\\ChatController.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "LocalMindApi\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:33:31.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Controllers\\UsersController.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "LocalMindApi\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:13:01.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250813090355_AddApiAI.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Migrations\\20250813090355_AddApiAI.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Migrations\\20250813090355_AddApiAI.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Migrations\\20250813090355_AddApiAI.cs",
+              "RelativeToolTip": "LocalMindApi\\Migrations\\20250813090355_AddApiAI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T09:03:55.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Models\\Users\\User.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Models\\Users\\User.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Models\\Users\\User.cs",
+              "RelativeToolTip": "LocalMindApi\\Models\\Users\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:31:54.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AccountService.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Services\\Accounts\\AccountService.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Services\\Accounts\\AccountService.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Services\\Accounts\\AccountService.cs",
+              "RelativeToolTip": "LocalMindApi\\Services\\Accounts\\AccountService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:27:39.092Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserCredential.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Models\\UserCredentials\\UserCredential.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Models\\UserCredentials\\UserCredential.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Models\\UserCredentials\\UserCredential.cs",
+              "RelativeToolTip": "LocalMindApi\\Models\\UserCredentials\\UserCredential.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:27:02.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ChatDetailService.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Services\\ChatDetails\\ChatDetailService.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Services\\ChatDetails\\ChatDetailService.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Services\\ChatDetails\\ChatDetailService.cs",
+              "RelativeToolTip": "LocalMindApi\\Services\\ChatDetails\\ChatDetailService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAuwDUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:10:15.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ILocalAIApiRepository.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\LocalAIs\\ILocalAIApiRepository.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Repositories\\LocalAIs\\ILocalAIApiRepository.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\LocalAIs\\ILocalAIApiRepository.cs",
+              "RelativeToolTip": "LocalMindApi\\Repositories\\LocalAIs\\ILocalAIApiRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T07:01:36.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatService.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Services\\Chats\\ChatService.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Services\\Chats\\ChatService.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Services\\Chats\\ChatService.cs",
+              "RelativeToolTip": "LocalMindApi\\Services\\Chats\\ChatService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wBIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T06:57:18.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LocalAIApiRepository.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\LocalAIs\\LocalAIApiRepository.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Repositories\\LocalAIs\\LocalAIApiRepository.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Repositories\\LocalAIs\\LocalAIApiRepository.cs",
+              "RelativeToolTip": "LocalMindApi\\Repositories\\LocalAIs\\LocalAIApiRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAxwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T06:51:40.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Program.cs",
+              "RelativeDocumentMoniker": "LocalMindApi\\Program.cs",
+              "ToolTip": "E:\\B_M__Personal Profile\\ShadowTextBotProject\\LocalMindApi\\LocalMindApi\\Program.cs",
+              "RelativeToolTip": "LocalMindApi\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAewDsAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-11T12:32:54.046Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
